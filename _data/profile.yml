@@ -31,12 +31,12 @@ short_bio: >-
   </p>
   <ul style="margin-top: 0;">
     <li>Modeling social and structural aspects of narrative discourse in social media</li>
-    <li>Evaluating robustness of deep learning models to linguistic variation, such as dialect</li>
+    <li>Evaluating robustness of deep learning models to linguistic variation, such as language and dialect</li>
     <li>Examining how people conceptualize language models and negotiate boundaries for acceptable use and personalization</li>
   </ul>
 
   <p>
-    I have an M.S. in Language Technologies from CMU and a B.S. in Computer Science and English from Duke University, where I was advised by <a href="https://scholars.duke.edu/person/aarthi.vadde">Aarthi Vadde</a>. I also previously worked as a software engineer at Amazon Web Services.
+    I have an M.S. in Language Technologies from CMU and a B.S. in Computer Science and English from Duke University, where I was advised by <a href="https://scholars.duke.edu/person/aarthi.vadde">Aarthi Vadde</a>. I have previously worked as a student researcher at Google DeepMind and as a software engineer at Amazon Web Services.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpeg
@@ -61,6 +61,10 @@ education:
   date: 8/18 - 12/18
 
 experience:
+- name: Google DeepMind
+  logo: /assets/images/logos/gdm.png
+  position: Student Researcher
+  date: 6/26 - 11/26
 - name: Amazon Web Services
   logo: /assets/images/logos/aws.png
   position: Software Developer Engineer 
