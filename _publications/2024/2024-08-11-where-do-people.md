@@ -1,7 +1,7 @@
 ---
 title: "Where Do People Tell Stories Online? Story Detection Across Online Communities"
 date: 2024-08-11
-selected: true
+selected: false
 pub: "ACL"
 pub_date: "2024"
 abstract: >-

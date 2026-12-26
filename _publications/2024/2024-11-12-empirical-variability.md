@@ -1,7 +1,7 @@
 ---
 title: "The Empirical Variability of Narrative Perceptions of Social Media Texts"
 date: 2024-11-12
-selected: true
+selected: false
 pub: "EMNLP"
 pub_date: "2024"
 abstract: >-
